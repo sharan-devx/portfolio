@@ -642,8 +642,8 @@ export default function App() {
               </a>
               <a
                 className="btn"
-                href="/Koona_Sharan_Kumar.pdf"
-                download="Koona Sharan Kumar.pdf"
+                href="/Koona_Sharan_Kumar_Resume.pdf"
+                download="Koona_Sharan_Kumar_Resume.pdf"
               >
                 Download
               </a>
