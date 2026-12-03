@@ -632,8 +632,20 @@ export default function App() {
               <a className="btn primary" href="#projects">
                 View projects
               </a>
-              <a className="btn" href="/Koona_Sharan_Kumar_Resume.pdf" target="_blank" rel="noreferrer">
+              <a
+                className="btn"
+                href="/Koona_Sharan_Kumar_Resume.pdf"
+                target="_blank"
+                rel="noreferrer"
+              >
                 View resume
+              </a>
+              <a
+                className="btn"
+                href="/Koona_Sharan_Kumar.pdf"
+                download="Koona Sharan Kumar.pdf"
+              >
+                Download
               </a>
               <a
                 className="btn"
